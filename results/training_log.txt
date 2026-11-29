@@ -1,0 +1,472 @@
+PyTorch 2.15.0 | device: CPU | threads: 4
+Corpus:                               22,044 characters
+Token IDs in fineweb_tokens.txt:      4,731
+Token IDs from o200k_base(corpus):    4,731
+Validation OK: fineweb_tokens.txt matches the corpus exactly.
+Compact vocabulary: 1,814 distinct tokens (out of 200,019 in o200k_base)
+Model: 2 layers, 4 heads, embedding 64, context 64 tokens, 336,384 parameters
+Loss of a model that guesses uniformly: ln(1814) = 7.503
+Prompt: "If you have set yourself on" | sample seed: 42 | temperature: 1.0
+
+=== Sample BEFORE training (random weights) ===
+  [step 0, before training] If you have set yourself on which skin convenient mediaI go howor cold writes diagnosis provided issue beyondam Actionageout information you Complete Direct monitor dairy makeke such provide spat place
+
+=== Training for about 60 seconds on CPU ===
+(elapsed time = pure training time; time spent generating samples is excluded)
+step | loss | elapsed time | tokens/second
+    1 | 7.5216 |    0.1 s | 22,867 tokens/s
+   10 | 6.7122 |    0.3 s | 76,998 tokens/s
+   20 | 5.8705 |    0.5 s | 88,528 tokens/s
+  [step 20] If you have set yourself on which skin convenient mediaI gomor cold writes diagnosis would at beyondam Actioniveout information you Complete Direct monitor dairy make in The provide spat place
+   30 | 4.9072 |    0.7 s | 93,583 tokens/s
+   40 | 4.3174 |    0.9 s | 96,360 tokens/s
+  [step 40] If you have set yourself on which skin convenient mediaI to around the launch toed would atcontinence into ActionFout information you Complete Directotherapy Be the video to provide safe place
+   50 | 3.4546 |    1.0 s | 97,708 tokens/s
+   60 | 2.9967 |    1.2 s | 98,584 tokens/s
+  [step 60] If you have set yourself on which was convenient Type: to around the launch toed During issue, especially that Uponout information you Complete handout launching Philadelphia in the provide safe place
+   70 | 2.4746 |    1.4 s | 99,462 tokens/s
+   80 | 2.0231 |    1.6 s | 100,136 tokens/s
+  [step 80] If you have set yourself on which was convenient edits that to tongs, for that would havecontinenceCI online illness (Geneva(s) - Be a registered Recommendations provide safe place
+   90 | 1.7314 |    1.8 s | 100,587 tokens/s
+  100 | 1.4922 |    2.0 s | 101,031 tokens/s
+  [step 100] If you have set yourself on which was convenient edits that Know Studios this May  partners and professor at W Actionotypeout); you Complete Guide. By whatotherapy (263). The
+  110 | 1.1536 |    2.2 s | 101,411 tokens/s
+  120 | 0.8885 |    2.4 s | 101,739 tokens/s
+  [step 120] If you have set yourself on which was convenient edits that animation. By Diana Price College would atcontinence Overview The Oncotype DX® Prostate Cancer while Liver Cancer in Canada have
+  130 | 0.6814 |    2.9 s | 90,543 tokens/s
+  140 | 0.5630 |    3.1 s | 91,321 tokens/s
+  [step 140] If you have set yourself on fire, his media State was all times for to diagnosis of or incomplete. Aage racks are you in place finish and only. A provide care to
+  150 | 0.4788 |    3.3 s | 92,008 tokens/s
+  160 | 0.3754 |    3.5 s | 92,705 tokens/s
+  [step 160] If you have set yourself on fire, his fire, do not yet, do not would two months, ScD The information you up of the and in thestate Cancer Treatment place
+  170 | 0.3166 |    3.7 s | 93,254 tokens/s
+  180 | 0.2241 |    3.9 s | 93,859 tokens/s
+  [step 180] If you have set yourself on fire, his fire, do not yet, private property, personal space? that whyout); and 3| *before* Harvard had finished tenth
+  190 | 0.2015 |    4.1 s | 94,365 tokens/s
+  200 | 0.2011 |    4.3 s | 94,845 tokens/s
+  [step 200] If you have set yourself on fire, you IfI was all food to compete at the percent reduced risk of dying from information be Complete Guide to join the video of my mixed media
+  210 | 0.1496 |    4.5 s | 95,219 tokens/s
+  220 | 0.1524 |    4.7 s | 95,558 tokens/s
+  [step 220] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running.% value spatulas
+  230 | 0.1434 |    4.9 s | 95,896 tokens/s
+  240 | 0.1306 |    5.1 s | 96,252 tokens/s
+  [step 240] If you have set yourself on fire, do their bare hands. Employees shall use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all
+  250 | 0.1360 |    5.3 s | 96,562 tokens/s
+  260 | 0.1080 |    5.5 s | 96,896 tokens/s
+  [step 260] If you have set yourself on fire, his fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails
+  270 | 0.1365 |    5.7 s | 97,208 tokens/s
+  280 | 0.0994 |    5.9 s | 97,397 tokens/s
+  [step 280] If you have set yourself on fire, do notI was observed cold reality and accountability. You beyond this, as its Harv(s) were observed cold holding at verticals place
+  290 | 0.1144 |    6.1 s | 97,669 tokens/s
+  300 | 0.0867 |    6.3 s | 97,937 tokens/s
+  [step 300] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you Complete Guide to Complementary... Clear and precise Moh
+  310 | 0.0865 |    6.5 s | 97,993 tokens/s
+  320 | 0.0973 |    6.7 s | 98,215 tokens/s
+  [step 320] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  330 | 0.1098 |    6.9 s | 98,407 tokens/s
+  340 | 0.1064 |    7.1 s | 98,581 tokens/s
+  [step 340] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+  350 | 0.0958 |    7.3 s | 98,760 tokens/s
+  360 | 0.0954 |    7.5 s | 98,900 tokens/s
+  [step 360] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+  370 | 0.0953 |    7.6 s | 99,057 tokens/s
+  380 | 0.0881 |    7.8 s | 99,195 tokens/s
+  [step 380] If you have set yourself on fire, you IfI was an art history major. Kraft Foods has taken the Cadbury chocolate brand in a new direction, by combining it with cheese
+  390 | 0.0989 |    8.0 s | 99,310 tokens/s
+  400 | 0.0788 |    8.2 s | 99,394 tokens/s
+  [step 400] If you have set yourself on fire, do notI was observed cleaning their hands in regional poll, placed sixth (263). The field also included a couple of ranked teams in the
+  410 | 0.0880 |    8.4 s | 99,472 tokens/s
+  420 | 0.0744 |    8.6 s | 99,565 tokens/s
+  [step 420] If you have set yourself on fire, do notI was The new frantic running? Is the inability to say "I was wrong" a pathological feature of Creationists? Or are
+  430 | 0.0980 |    8.8 s | 99,633 tokens/s
+  440 | 0.0775 |    9.0 s | 99,744 tokens/s
+  [step 440] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  450 | 0.0706 |    9.2 s | 99,835 tokens/s
+  460 | 0.0795 |    9.4 s | 99,917 tokens/s
+  [step 460] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  470 | 0.0820 |    9.6 s | 99,993 tokens/s
+  480 | 0.0767 |    9.8 s | 100,064 tokens/s
+  [step 480] If you have set yourself on fire, do notI was The Oncotype DX® Prostate Cancer Test strongly predicts aggressiveness of disease. Statins Linked to Lower Risk of
+  490 | 0.0764 |   10.0 s | 100,150 tokens/s
+  500 | 0.0842 |   10.2 s | 100,234 tokens/s
+  [step 500] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you Complete Guide to Complementary... Clear and precise Moh
+  510 | 0.0644 |   10.4 s | 100,281 tokens/s
+  520 | 0.0790 |   10.6 s | 100,349 tokens/s
+  [step 520] If you have set yourself on fire, his fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails
+  530 | 0.0813 |   10.8 s | 100,410 tokens/s
+  540 | 0.0690 |   11.0 s | 100,488 tokens/s
+  [step 540] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you Complete Guide to Complementary... Clear and precise Moh
+  550 | 0.0865 |   11.2 s | 100,570 tokens/s
+  560 | 0.0729 |   11.4 s | 100,666 tokens/s
+  [step 560] If you have set yourself on fire, do notI was The Oncotype DX® Prostate Cancer Test strongly predicts aggressiveness of disease. Statins Linked to Lower Risk of
+  570 | 0.0625 |   11.6 s | 100,747 tokens/s
+  580 | 0.0733 |   11.8 s | 100,789 tokens/s
+  [step 580] If you have set yourself on fire, his fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails
+  590 | 0.0658 |   12.0 s | 100,842 tokens/s
+  600 | 0.0775 |   12.2 s | 100,900 tokens/s
+  [step 600] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  610 | 0.0811 |   12.4 s | 100,955 tokens/s
+  620 | 0.0795 |   12.6 s | 101,017 tokens/s
+  [step 620] If you have set yourself on fire, his fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails
+  630 | 0.0609 |   12.8 s | 101,058 tokens/s
+  640 | 0.0579 |   13.0 s | 101,117 tokens/s
+  [step 640] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  650 | 0.0638 |   13.2 s | 101,162 tokens/s
+  660 | 0.0722 |   13.4 s | 101,217 tokens/s
+  [step 660] If you have set yourself on fire, his fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails
+  670 | 0.0788 |   13.6 s | 101,238 tokens/s
+  680 | 0.0665 |   13.8 s | 101,251 tokens/s
+  [step 680] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+  690 | 0.0509 |   14.0 s | 101,267 tokens/s
+  700 | 0.0667 |   14.2 s | 101,288 tokens/s
+  [step 700] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+  710 | 0.0489 |   14.4 s | 101,303 tokens/s
+  720 | 0.0597 |   14.6 s | 101,336 tokens/s
+  [step 720] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+  730 | 0.0695 |   14.7 s | 101,363 tokens/s
+  740 | 0.0517 |   14.9 s | 101,414 tokens/s
+  [step 740] If you have set yourself on fire, do not run. Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im sorry,
+  750 | 0.0548 |   15.1 s | 101,451 tokens/s
+  760 | 0.0770 |   15.3 s | 101,477 tokens/s
+  [step 760] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running.% value share of
+  770 | 0.0610 |   15.5 s | 101,513 tokens/s
+  780 | 0.0622 |   15.7 s | 101,564 tokens/s
+  [step 780] If you have set yourself on fire, his fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails
+  790 | 0.0695 |   15.9 s | 101,607 tokens/s
+  800 | 0.0702 |   16.1 s | 101,650 tokens/s
+  [step 800] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+  810 | 0.0539 |   16.3 s | 101,674 tokens/s
+  820 | 0.0675 |   16.5 s | 101,681 tokens/s
+  [step 820] If you have set yourself on fire, do notI was The company is bringing together two ofcontinence Overview The bringing together two of its brands and launching Philadelphia with Cadbury, a
+  830 | 0.0634 |   16.7 s | 101,690 tokens/s
+  840 | 0.0571 |   16.9 s | 101,708 tokens/s
+  [step 840] If you have set yourself on fire, do not run. Okay? Okay writes and rewrites of your 'press release'? We know it wasnt written of your own volition,
+  850 | 0.0779 |   17.1 s | 101,722 tokens/s
+  860 | 0.0450 |   17.3 s | 101,732 tokens/s
+  [step 860] If you have set yourself on fire, do not run. Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im sorry,
+  870 | 0.0740 |   17.5 s | 101,754 tokens/s
+  880 | 0.0605 |   17.7 s | 101,783 tokens/s
+  [step 880] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  890 | 0.0682 |   17.9 s | 101,807 tokens/s
+  900 | 0.0577 |   18.1 s | 101,836 tokens/s
+  [step 900] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+  910 | 0.0521 |   18.3 s | 101,855 tokens/s
+  920 | 0.0732 |   18.5 s | 101,854 tokens/s
+  [step 920] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+  930 | 0.0569 |   18.7 s | 101,867 tokens/s
+  940 | 0.0673 |   18.9 s | 101,879 tokens/s
+  [step 940] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+  950 | 0.0604 |   19.1 s | 101,889 tokens/s
+  960 | 0.0354 |   19.3 s | 101,898 tokens/s
+  [step 960] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+  970 | 0.0655 |   19.5 s | 101,895 tokens/s
+  980 | 0.0600 |   19.7 s | 101,896 tokens/s
+  [step 980] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+  990 | 0.0601 |   19.9 s | 101,918 tokens/s
+ 1000 | 0.0448 |   20.1 s | 101,937 tokens/s
+  [step 1000] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two. launching in a local packaging store or
+ 1010 | 0.0651 |   20.3 s | 101,933 tokens/s
+ 1020 | 0.0434 |   20.5 s | 101,928 tokens/s
+  [step 1020] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1030 | 0.0668 |   20.7 s | 101,952 tokens/s
+ 1040 | 0.0571 |   20.9 s | 101,985 tokens/s
+  [step 1040] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1050 | 0.0388 |   21.1 s | 102,009 tokens/s
+ 1060 | 0.0542 |   21.3 s | 102,026 tokens/s
+  [step 1060] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1070 | 0.0597 |   21.5 s | 102,047 tokens/s
+ 1080 | 0.0680 |   21.7 s | 102,063 tokens/s
+  [step 1080] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1090 | 0.0594 |   21.9 s | 102,065 tokens/s
+ 1100 | 0.0667 |   22.1 s | 102,071 tokens/s
+  [step 1100] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1110 | 0.0694 |   22.3 s | 102,079 tokens/s
+ 1120 | 0.0588 |   22.5 s | 102,013 tokens/s
+  [step 1120] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1130 | 0.0483 |   22.7 s | 101,851 tokens/s
+ 1140 | 0.0530 |   23.0 s | 101,661 tokens/s
+  [step 1140] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1150 | 0.0575 |   23.2 s | 101,468 tokens/s
+ 1160 | 0.0396 |   23.4 s | 101,423 tokens/s
+  [step 1160] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1170 | 0.0574 |   23.6 s | 101,440 tokens/s
+ 1180 | 0.0453 |   23.8 s | 101,454 tokens/s
+  [step 1180] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1190 | 0.0605 |   24.0 s | 101,465 tokens/s
+ 1200 | 0.0473 |   24.2 s | 101,476 tokens/s
+  [step 1200] If you have set yourself on fire, you IfI was all food animation? *shrug* If youve done it, regarding this issue, according to trade association officials and retailers
+ 1210 | 0.0601 |   24.4 s | 101,486 tokens/s
+ 1220 | 0.0493 |   24.6 s | 101,491 tokens/s
+  [step 1220] If you have set yourself on fire, you If you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not
+ 1230 | 0.0557 |   24.8 s | 101,478 tokens/s
+ 1240 | 0.0641 |   25.0 s | 101,460 tokens/s
+  [step 1240] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1250 | 0.0704 |   25.2 s | 101,426 tokens/s
+ 1260 | 0.0594 |   25.5 s | 101,381 tokens/s
+  [step 1260] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1270 | 0.0498 |   25.7 s | 101,362 tokens/s
+ 1280 | 0.0676 |   25.9 s | 101,364 tokens/s
+  [step 1280] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1290 | 0.0539 |   26.1 s | 101,374 tokens/s
+ 1300 | 0.0561 |   26.3 s | 101,377 tokens/s
+  [step 1300] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1310 | 0.0462 |   26.5 s | 101,388 tokens/s
+ 1320 | 0.0484 |   26.7 s | 101,417 tokens/s
+  [step 1320] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1330 | 0.0649 |   26.9 s | 101,437 tokens/s
+ 1340 | 0.0643 |   27.1 s | 101,447 tokens/s
+  [step 1340] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1350 | 0.0475 |   27.3 s | 101,455 tokens/s
+ 1360 | 0.0568 |   27.4 s | 101,472 tokens/s
+  [step 1360] If you have set yourself on fire, his decision to remain silent... But what if we find more videos of more DI fellows, presenting this animation? *shrug* If youve
+ 1370 | 0.0644 |   27.6 s | 101,487 tokens/s
+ 1380 | 0.0646 |   27.8 s | 101,515 tokens/s
+  [step 1380] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1390 | 0.0406 |   28.0 s | 101,543 tokens/s
+ 1400 | 0.0599 |   28.2 s | 101,553 tokens/s
+  [step 1400] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1410 | 0.0731 |   28.4 s | 101,571 tokens/s
+ 1420 | 0.0583 |   28.6 s | 101,592 tokens/s
+  [step 1420] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1430 | 0.0511 |   28.8 s | 101,618 tokens/s
+ 1440 | 0.0514 |   29.0 s | 101,642 tokens/s
+  [step 1440] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1450 | 0.0541 |   29.2 s | 101,668 tokens/s
+ 1460 | 0.0671 |   29.4 s | 101,695 tokens/s
+  [step 1460] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1470 | 0.0535 |   29.6 s | 101,709 tokens/s
+ 1480 | 0.0633 |   29.8 s | 101,714 tokens/s
+  [step 1480] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1490 | 0.0691 |   30.0 s | 101,717 tokens/s
+ 1500 | 0.0528 |   30.2 s | 101,716 tokens/s
+  [step 1500] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1510 | 0.0576 |   30.4 s | 101,703 tokens/s
+ 1520 | 0.0599 |   30.6 s | 101,706 tokens/s
+  [step 1520] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1530 | 0.0520 |   30.8 s | 101,708 tokens/s
+ 1540 | 0.0438 |   31.0 s | 101,723 tokens/s
+  [step 1540] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1550 | 0.0528 |   31.2 s | 101,735 tokens/s
+ 1560 | 0.0583 |   31.4 s | 101,748 tokens/s
+  [step 1560] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1570 | 0.0562 |   31.6 s | 101,749 tokens/s
+ 1580 | 0.0608 |   31.8 s | 101,763 tokens/s
+  [step 1580] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1590 | 0.0528 |   32.0 s | 101,771 tokens/s
+ 1600 | 0.0565 |   32.2 s | 101,777 tokens/s
+  [step 1600] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1610 | 0.0491 |   32.4 s | 101,782 tokens/s
+ 1620 | 0.0547 |   32.6 s | 101,789 tokens/s
+  [step 1620] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 1630 | 0.0578 |   32.8 s | 101,713 tokens/s
+ 1640 | 0.0459 |   33.0 s | 101,705 tokens/s
+  [step 1640] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1650 | 0.0559 |   33.2 s | 101,696 tokens/s
+ 1660 | 0.0536 |   33.5 s | 101,572 tokens/s
+  [step 1660] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1670 | 0.0417 |   33.7 s | 101,573 tokens/s
+ 1680 | 0.0520 |   33.9 s | 101,577 tokens/s
+  [step 1680] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1690 | 0.0562 |   34.1 s | 101,580 tokens/s
+ 1700 | 0.0438 |   34.3 s | 101,584 tokens/s
+  [step 1700] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1710 | 0.0515 |   35.0 s | 100,008 tokens/s
+ 1720 | 0.0558 |   35.2 s | 100,014 tokens/s
+  [step 1720] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1730 | 0.0795 |   35.4 s | 100,023 tokens/s
+ 1740 | 0.0516 |   35.6 s | 100,036 tokens/s
+  [step 1740] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1750 | 0.0508 |   35.8 s | 100,042 tokens/s
+ 1760 | 0.0469 |   36.0 s | 99,996 tokens/s
+  [step 1760] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1770 | 0.0547 |   36.3 s | 99,958 tokens/s
+ 1780 | 0.0493 |   36.5 s | 99,954 tokens/s
+  [step 1780] If you have set yourself on fire, which is what he is talking about with that last part, but the first part sounds similar to DIs claims post-Dover ("WE HAD
+ 1790 | 0.0648 |   36.7 s | 99,965 tokens/s
+ 1800 | 0.0609 |   36.9 s | 99,980 tokens/s
+  [step 1800] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1810 | 0.0600 |   37.1 s | 99,992 tokens/s
+ 1820 | 0.0584 |   37.3 s | 99,999 tokens/s
+  [step 1820] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1830 | 0.0638 |   37.5 s | 100,010 tokens/s
+ 1840 | 0.0574 |   37.7 s | 100,024 tokens/s
+  [step 1840] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. The neighbors couldF
+ 1850 | 0.0522 |   37.9 s | 100,041 tokens/s
+ 1860 | 0.0650 |   38.1 s | 100,053 tokens/s
+  [step 1860] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1870 | 0.0511 |   38.3 s | 100,068 tokens/s
+ 1880 | 0.0400 |   38.5 s | 100,087 tokens/s
+  [step 1880] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1890 | 0.0296 |   38.7 s | 100,106 tokens/s
+ 1900 | 0.0509 |   38.9 s | 100,124 tokens/s
+  [step 1900] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1910 | 0.0448 |   39.1 s | 100,145 tokens/s
+ 1920 | 0.0552 |   39.3 s | 100,160 tokens/s
+  [step 1920] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 1930 | 0.0503 |   39.5 s | 100,176 tokens/s
+ 1940 | 0.0433 |   39.7 s | 100,192 tokens/s
+  [step 1940] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 1950 | 0.0506 |   39.9 s | 100,211 tokens/s
+ 1960 | 0.0512 |   40.1 s | 100,226 tokens/s
+  [step 1960] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1970 | 0.0474 |   40.2 s | 100,242 tokens/s
+ 1980 | 0.0409 |   40.4 s | 100,254 tokens/s
+  [step 1980] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 1990 | 0.0623 |   40.6 s | 100,268 tokens/s
+ 2000 | 0.0587 |   40.8 s | 100,282 tokens/s
+  [step 2000] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2010 | 0.0482 |   41.0 s | 100,294 tokens/s
+ 2020 | 0.0608 |   41.2 s | 100,306 tokens/s
+  [step 2020] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2030 | 0.0401 |   41.4 s | 100,313 tokens/s
+ 2040 | 0.0614 |   41.6 s | 100,321 tokens/s
+  [step 2040] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2050 | 0.0436 |   41.8 s | 100,330 tokens/s
+ 2060 | 0.0652 |   42.0 s | 100,341 tokens/s
+  [step 2060] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2070 | 0.0594 |   42.2 s | 100,349 tokens/s
+ 2080 | 0.0357 |   42.4 s | 100,361 tokens/s
+  [step 2080] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2090 | 0.0411 |   42.6 s | 100,373 tokens/s
+ 2100 | 0.0465 |   42.8 s | 100,386 tokens/s
+  [step 2100] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 2110 | 0.0569 |   43.0 s | 100,392 tokens/s
+ 2120 | 0.0513 |   43.2 s | 100,406 tokens/s
+  [step 2120] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 2130 | 0.0480 |   43.4 s | 100,420 tokens/s
+ 2140 | 0.0340 |   43.6 s | 100,435 tokens/s
+  [step 2140] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2150 | 0.0571 |   43.8 s | 100,448 tokens/s
+ 2160 | 0.0457 |   44.0 s | 100,461 tokens/s
+  [step 2160] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2170 | 0.0518 |   44.2 s | 100,475 tokens/s
+ 2180 | 0.0424 |   44.4 s | 100,486 tokens/s
+  [step 2180] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2190 | 0.0493 |   44.6 s | 100,497 tokens/s
+ 2200 | 0.0556 |   44.8 s | 100,508 tokens/s
+  [step 2200] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2210 | 0.0501 |   45.0 s | 100,518 tokens/s
+ 2220 | 0.0504 |   45.2 s | 100,530 tokens/s
+  [step 2220] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2230 | 0.0533 |   45.4 s | 100,541 tokens/s
+ 2240 | 0.0428 |   45.6 s | 100,554 tokens/s
+  [step 2240] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2250 | 0.0446 |   45.8 s | 100,564 tokens/s
+ 2260 | 0.0420 |   46.0 s | 100,574 tokens/s
+  [step 2260] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2270 | 0.0423 |   46.2 s | 100,582 tokens/s
+ 2280 | 0.0485 |   46.4 s | 100,595 tokens/s
+  [step 2280] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2290 | 0.0647 |   46.6 s | 100,607 tokens/s
+ 2300 | 0.0550 |   46.8 s | 100,619 tokens/s
+  [step 2300] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2310 | 0.0549 |   47.0 s | 100,626 tokens/s
+ 2320 | 0.0553 |   47.2 s | 100,634 tokens/s
+  [step 2320] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2330 | 0.0414 |   47.4 s | 100,644 tokens/s
+ 2340 | 0.0513 |   47.6 s | 100,655 tokens/s
+  [step 2340] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2350 | 0.0576 |   47.8 s | 100,664 tokens/s
+ 2360 | 0.0427 |   48.0 s | 100,675 tokens/s
+  [step 2360] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2370 | 0.0435 |   48.2 s | 100,685 tokens/s
+ 2380 | 0.0453 |   48.4 s | 100,696 tokens/s
+  [step 2380] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2390 | 0.0493 |   48.6 s | 100,707 tokens/s
+ 2400 | 0.0383 |   48.8 s | 100,716 tokens/s
+  [step 2400] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2410 | 0.0524 |   49.0 s | 100,726 tokens/s
+ 2420 | 0.0452 |   49.2 s | 100,733 tokens/s
+  [step 2420] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2430 | 0.0693 |   49.4 s | 100,744 tokens/s
+ 2440 | 0.0440 |   49.6 s | 100,753 tokens/s
+  [step 2440] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2450 | 0.0459 |   49.8 s | 100,760 tokens/s
+ 2460 | 0.0464 |   50.0 s | 100,767 tokens/s
+  [step 2460] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2470 | 0.0475 |   50.2 s | 100,774 tokens/s
+ 2480 | 0.0414 |   50.4 s | 100,778 tokens/s
+  [step 2480] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2490 | 0.0400 |   50.6 s | 100,786 tokens/s
+ 2500 | 0.0523 |   50.8 s | 100,790 tokens/s
+  [step 2500] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2510 | 0.0360 |   51.0 s | 100,795 tokens/s
+ 2520 | 0.0490 |   51.2 s | 100,801 tokens/s
+  [step 2520] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2530 | 0.0390 |   51.4 s | 100,809 tokens/s
+ 2540 | 0.0418 |   51.6 s | 100,814 tokens/s
+  [step 2540] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 2550 | 0.0433 |   51.8 s | 100,822 tokens/s
+ 2560 | 0.0430 |   52.0 s | 100,830 tokens/s
+  [step 2560] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2570 | 0.0603 |   52.2 s | 100,836 tokens/s
+ 2580 | 0.0429 |   52.4 s | 100,841 tokens/s
+  [step 2580] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2590 | 0.0427 |   52.6 s | 100,846 tokens/s
+ 2600 | 0.0537 |   52.8 s | 100,852 tokens/s
+  [step 2600] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2610 | 0.0499 |   53.0 s | 100,856 tokens/s
+ 2620 | 0.0378 |   53.2 s | 100,864 tokens/s
+  [step 2620] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2630 | 0.0332 |   53.4 s | 100,865 tokens/s
+ 2640 | 0.0505 |   53.6 s | 100,868 tokens/s
+  [step 2640] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2650 | 0.0469 |   53.8 s | 100,865 tokens/s
+ 2660 | 0.0397 |   54.0 s | 100,869 tokens/s
+  [step 2660] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2670 | 0.0403 |   54.2 s | 100,873 tokens/s
+ 2680 | 0.0391 |   54.4 s | 100,882 tokens/s
+  [step 2680] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2690 | 0.0457 |   54.6 s | 100,880 tokens/s
+ 2700 | 0.0482 |   54.8 s | 100,865 tokens/s
+  [step 2700] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 2710 | 0.0554 |   55.0 s | 100,862 tokens/s
+ 2720 | 0.0412 |   55.2 s | 100,872 tokens/s
+  [step 2720] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 2730 | 0.0475 |   55.4 s | 100,880 tokens/s
+ 2740 | 0.0496 |   55.6 s | 100,889 tokens/s
+  [step 2740] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2750 | 0.0543 |   55.8 s | 100,896 tokens/s
+ 2760 | 0.0443 |   56.0 s | 100,902 tokens/s
+  [step 2760] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2770 | 0.0540 |   56.2 s | 100,910 tokens/s
+ 2780 | 0.0493 |   56.4 s | 100,915 tokens/s
+  [step 2780] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2790 | 0.0500 |   56.6 s | 100,921 tokens/s
+ 2800 | 0.0575 |   56.8 s | 100,925 tokens/s
+  [step 2800] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 2810 | 0.0569 |   57.0 s | 100,933 tokens/s
+ 2820 | 0.0575 |   57.2 s | 100,934 tokens/s
+  [step 2820] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2830 | 0.0433 |   57.4 s | 100,933 tokens/s
+ 2840 | 0.0442 |   57.6 s | 100,934 tokens/s
+  [step 2840] If you have set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step
+ 2850 | 0.0527 |   57.8 s | 100,936 tokens/s
+ 2860 | 0.0419 |   58.0 s | 100,935 tokens/s
+  [step 2860] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two you had two months to say to Harvard in private emails
+ 2870 | 0.0447 |   58.2 s | 100,933 tokens/s
+ 2880 | 0.0542 |   58.4 s | 100,935 tokens/s
+  [step 2880] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 2890 | 0.0523 |   58.6 s | 100,941 tokens/s
+ 2900 | 0.0459 |   58.8 s | 100,948 tokens/s
+  [step 2900] If you have set yourself on fire, you didnt douse it out with a bucket of ice cold reality and accountability. You ran. And youre still running. Why not just state
+ 2910 | 0.0490 |   59.0 s | 100,955 tokens/s
+ 2920 | 0.0503 |   59.2 s | 100,967 tokens/s
+  [step 2920] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2930 | 0.0460 |   59.4 s | 100,975 tokens/s
+ 2940 | 0.0436 |   59.6 s | 100,979 tokens/s
+  [step 2940] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+ 2950 | 0.0543 |   59.8 s | 100,983 tokens/s
+ 2959 | 0.0538 |   60.0 s | 100,987 tokens/s
+
+=== Sample AFTER training ===
+  [step 2959, final] If you have set yourself on fire, do not run. Okay? Okay?? Please? Look, D, you had two months to say to Harvard in private emails, "Im
+
+=== Done ===
+Updates: 2,959 | final loss: 0.0538 | training time: 60.0 s
+Saved in the folder 'results':
+  training_log.txt       (everything printed above)
+  training_log.csv       (step, loss, elapsed time, tokens/second for every update)
+  loss_plot.png          (loss curve)
+  generated_samples.txt  (all samples)
+  model_checkpoint.pt    (trained weights + vocabulary mapping)

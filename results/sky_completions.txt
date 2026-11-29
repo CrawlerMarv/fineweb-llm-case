@@ -1,0 +1,7 @@
+Prompt: "The sky is"
+Prompt tokens (o200k_base ID -> text): 976 -> 'The', 17307 -> ' sky', 382 -> ' is'
+Model vocabulary: 1814 tokens (only tokens that occur in fineweb_corpus.txt)
+
+FAILED: these prompt tokens do not occur in fineweb_corpus.txt, so they are not in the model's vocabulary:
+  17307 -> ' sky'
+The model has no embedding for these tokens and cannot process this prompt.

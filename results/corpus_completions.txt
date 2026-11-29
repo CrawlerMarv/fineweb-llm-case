@@ -1,0 +1,108 @@
+Chosen sentence (appears exactly in fineweb_corpus.txt): "I wont use it again."
+Sentence beginning used as prompt: "I wont use"
+Beginning tokens (o200k_base ID -> text): 40 -> 'I', 52668 -> ' wont', 1199 -> ' use'
+All beginning tokens are in the model's vocabulary: yes
+100 completions, 20 new tokens each, temperature 1.0, seeds 0-99
+
+  1: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  2: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  3: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  4: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  5: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  6: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  7: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+  8: I wont use it again. I really do like 'Inner Life', though, if that I really, and would
+  9: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 10: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 11: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 12: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 13: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 14: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 15: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 16: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 17: I wont use it again. I returned with my camera, so that I could share my question with the world:
+ 18: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 19: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 20: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 21: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 22: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 23: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 24: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 25: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 26: I wont use it again. I really do like 'Inner Life', though, didnt share it in classroom presentations,
+ 27: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 28: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 29: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 30: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 31: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 32: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 33: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 34: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 35: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 36: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 37: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 38: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 39: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 40: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 41: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 42: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 43: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 44: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 45: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 46: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 47: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 48: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 49: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 50: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 51: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 52: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 53: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 54: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 55: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 56: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 57: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 58: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 59: I wont use it again. I really do? *shrug* If youve set yourself on fire, grocery issue
+ 60: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 61: I wont use it again. I really do like 'Inner Life', though, til and would love to use it
+ 62: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 63: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 64: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 65: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 66: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 67: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 68: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 69: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 70: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 71: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 72: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 73: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 74: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 75: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 76: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 77: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 78: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 79: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 80: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 81: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 82: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 83: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 84: I wont use it again. I really do like 'press release'? We know it again. I really do like
+ 85: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 86: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 87: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 88: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 89: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 90: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 91: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 92: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 93: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 94: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 95: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 96: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 97: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 98: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+ 99: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+100: I wont use it again. I really do like 'Inner Life', though, and would love to use it in
+
+Completions that reproduce the original sentence word for word (as far as generated): 100/100

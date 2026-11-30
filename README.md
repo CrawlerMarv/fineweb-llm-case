@@ -29,7 +29,7 @@ This repository contains all files created for the case *"From internet text to 
 - The loss fell from the random-guessing level (ln 1,814 ≈ 7.50) to 0.054.
 - Before training, the generated text was random token salad; after training, the model reproduced the corpus word for word. With 4,731 tokens and about 1,280 passes over the same text, the model **memorized** the data instead of learning general language.
 - *"The sky is …"* failed: the token " sky" never occurs in the corpus, so the model has no embedding for it.
-- A sentence from the corpus ("I wont use …") was completed identically in 100 out of 100 runs with different random seeds, including the original typo "wont".
+- The beginning "I wont use" from the corpus was completed to the original sentence "I wont use it again." in 100 out of 100 runs with different random seeds; in 94 runs all 20 generated tokens matched the corpus word for word.
 
 **4. Base model and assistant (SmolLM2-135M vs. SmolLM2-135M-Instruct):** The base model continues text (e.g. it turns "What is 2+2?" into a quiz list), while the instruct model answers like an assistant. Putting a Human/Assistant conversation in front of "Why is the sky blue?" made the base model answer in assistant style, but the content was a hallucination. The knowledge-cutoff test showed confidently invented Nobel Prize winners for both 2020 and 2026.
 
